@@ -1,0 +1,1221 @@
+road_id,from_id,to_id,distance_m,base_time_s,road_type,road_name,one_way
+1,1,52,652.88,52,secondary,,yes
+2,3,42,482.55,50,tertiary,,no
+3,4,48,579.55,60,tertiary,Rawal Avenue,no
+4,5,35,388.73,40,tertiary,Abbaseen Avenue,yes
+5,7,37,397.64,41,tertiary,Jhelum Road,no
+6,8,24,389.91,31,secondary,NFC,yes
+7,10,23,531.14,42,secondary,College Road,yes
+8,12,19,244.78,20,secondary,College Road,yes
+9,14,18,201.34,21,tertiary,Zaheer Avenue,yes
+10,16,96,1218.64,125,tertiary,Tehaty Road,no
+11,17,2,145.71,12,secondary,,yes
+12,18,13,234.15,19,secondary,College Road,yes
+13,18,19,12.88,1,tertiary,Zaheer Avenue,yes
+14,19,21,16.58,1,secondary,College Road,yes
+15,20,15,213.64,22,tertiary,Zaheer Avenue,yes
+16,20,18,15.95,1,secondary,College Road,yes
+17,21,20,12.67,1,tertiary,Zaheer Avenue,yes
+18,21,107,1145.73,92,secondary,College Road,yes
+19,22,9,377.86,30,secondary,NFC,yes
+20,22,24,13.08,1,tertiary,NFC,yes
+21,23,22,7.25,1,tertiary,NFC,yes
+22,24,27,7.05,1,tertiary,NFC,yes
+23,25,11,539.17,43,secondary,College Road,yes
+24,25,23,11.56,1,tertiary,NFC,yes
+25,26,32,461.29,47,tertiary,Khaki Shah Darbar Road,no
+26,27,29,11.30,1,tertiary,NFC,yes
+27,27,37,368.12,38,tertiary,Mangla Avenue,yes
+28,28,25,6.04,1,tertiary,NFC,yes
+29,29,30,2.82,1,tertiary,NFC,yes
+30,30,28,15.08,2,tertiary,NFC,yes
+31,30,47,298.92,31,tertiary,,yes
+32,32,26,461.29,47,tertiary,Khaki Shah Darbar Road,no
+33,32,43,241.58,25,tertiary,Khaki Shah Darbar Road,no
+34,33,56,587.57,35,primary,Jinnah Avenue,yes
+35,34,6,388.54,40,tertiary,Abbaseen Avenue,yes
+36,34,35,9.59,1,tertiary,Mangla Avenue,yes
+37,35,38,12.50,1,tertiary,Abbaseen Avenue,yes
+38,36,34,70.38,7,tertiary,Mangla Avenue,yes
+39,37,7,397.64,41,tertiary,Jhelum Road,no
+40,37,36,418.90,43,tertiary,Mangla Avenue,yes
+41,37,41,10.49,1,tertiary,Jhelum Road,no
+42,38,39,9.79,1,tertiary,Mangla Avenue,yes
+43,38,53,251.89,26,tertiary,Abbaseen Avenue,yes
+44,39,34,12.88,1,tertiary,Abbaseen Avenue,yes
+45,39,40,68.80,7,tertiary,Mangla Avenue,yes
+46,40,41,420.43,43,tertiary,Mangla Avenue,yes
+47,41,29,376.92,39,tertiary,Mangla Avenue,yes
+48,41,37,10.49,1,tertiary,Jhelum Road,no
+49,41,62,302.89,31,tertiary,Jhelum Road,no
+50,42,3,482.55,50,tertiary,,no
+51,42,51,839.08,86,tertiary,WAPDA Town,no
+52,42,64,275.82,28,tertiary,,no
+53,43,32,241.58,25,tertiary,Khaki Shah Darbar Road,no
+54,43,44,212.27,22,tertiary,Khaki Shah Darbar Road,no
+55,44,20,404.57,32,secondary,College Road,yes
+56,44,43,212.27,22,tertiary,Khaki Shah Darbar Road,no
+57,45,28,295.61,30,tertiary,,yes
+58,45,65,243.60,25,tertiary,,no
+59,46,116,687.60,71,tertiary,Bagrian Road,no
+60,47,68,243.86,25,tertiary,,no
+61,48,4,579.55,60,tertiary,Rawal Avenue,no
+62,48,50,14.31,1,tertiary,Rawal Avenue,no
+63,49,17,478.65,38,secondary,,yes
+64,50,48,14.31,1,tertiary,Rawal Avenue,no
+65,50,58,148.09,15,tertiary,Rawal Avenue,yes
+66,51,42,839.08,86,tertiary,WAPDA Town,no
+67,52,31,620.84,37,primary,Jinnah Avenue,yes
+68,52,56,129.48,10,secondary,,yes
+69,53,54,12.05,1,tertiary,Tarbela Avenue,no
+70,53,59,47.61,5,tertiary,Abbaseen Avenue,yes
+71,54,39,253.58,26,tertiary,Abbaseen Avenue,yes
+72,54,53,12.05,1,tertiary,Tarbela Avenue,no
+73,54,60,76.35,8,tertiary,Tarbela Avenue,no
+74,55,49,138.19,11,secondary,,yes
+75,55,77,391.95,24,primary,Jinnah Avenue,yes
+76,56,72,157.01,13,secondary,,yes
+77,57,48,151.61,16,tertiary,Rawal Avenue,yes
+78,57,58,12.21,1,tertiary,Tarbela Avenue,no
+79,58,57,12.21,1,tertiary,Tarbela Avenue,no
+80,58,63,605.72,62,tertiary,,yes
+81,58,69,157.13,16,tertiary,Tarbela Avenue,no
+82,59,57,598.44,62,tertiary,Tarbela Avenue,yes
+83,59,63,11.66,1,tertiary,Abbaseen Avenue,yes
+84,60,54,76.35,8,tertiary,Tarbela Avenue,no
+85,60,62,435.88,45,tertiary,Tarbela Avenue,no
+86,60,70,76.61,8,tertiary,Tarbela Avenue,no
+87,61,64,7.53,1,tertiary,,no
+88,61,78,203.50,21,tertiary,واپڈا ٹاؤن,no
+89,62,41,302.89,31,tertiary,Jhelum Road,no
+90,62,60,435.88,45,tertiary,Tarbela Avenue,no
+91,62,103,440.01,45,tertiary,Jhelum Road,no
+92,63,71,38.46,4,tertiary,Abbaseen Avenue,yes
+93,64,42,275.82,28,tertiary,,no
+94,64,61,7.53,1,tertiary,,no
+95,64,76,133.24,14,tertiary,,no
+96,65,45,243.60,25,tertiary,,no
+97,65,66,7.92,1,tertiary,,no
+98,65,68,9.05,1,tertiary,,no
+99,66,65,7.92,1,tertiary,,no
+100,67,68,20.98,2,tertiary,,no
+101,68,47,243.86,25,tertiary,,no
+102,68,65,9.05,1,tertiary,,no
+103,68,67,20.98,2,tertiary,,no
+104,69,58,157.13,16,tertiary,Tarbela Avenue,no
+105,69,78,626.30,64,tertiary,Tarbela Avenue,no
+106,69,89,274.08,28,tertiary,WAPDA Town,no
+107,70,54,95.51,10,tertiary,Abbaseen Avenue,yes
+108,70,60,76.61,8,tertiary,Tarbela Avenue,no
+109,70,71,12.79,1,tertiary,Tarbela Avenue,no
+110,71,70,12.79,1,tertiary,Tarbela Avenue,no
+111,71,81,190.31,20,tertiary,Abbaseen Avenue,yes
+112,72,73,297.35,27,tertiary,پی یو ایچ ایس-Ⅱ مرکزی سڑک,yes
+113,72,75,90.40,7,secondary,,yes
+114,74,75,285.43,26,tertiary,PUEHS-II Main Road,yes
+115,75,98,352.39,28,secondary,,yes
+116,76,49,379.37,23,primary,Jinnah Avenue,yes
+117,76,64,133.24,14,tertiary,,no
+118,77,97,779.49,80,tertiary,Tariq Ismail Road,no
+119,77,165,1307.15,78,primary,Jinnah Avenue,yes
+120,78,61,203.50,21,tertiary,واپڈا ٹاؤن,no
+121,78,69,626.30,64,tertiary,Tarbela Avenue,no
+122,78,79,2.97,1,tertiary,Tarbela Avenue,no
+123,78,89,758.13,78,tertiary,واپڈا ٹاؤن,no
+124,79,78,2.97,1,tertiary,Tarbela Avenue,no
+125,79,80,30.04,3,tertiary,Tarbela Avenue,no
+126,80,79,30.04,3,tertiary,Tarbela Avenue,no
+127,80,84,66.95,7,tertiary,Tarbela Avenue,no
+128,81,82,14.03,1,tertiary,واپڈا ٹاؤن,no
+129,81,83,9.75,1,tertiary,Abbaseen Avenue,yes
+130,81,89,710.82,73,tertiary,واپڈا ٹاؤن,no
+131,82,70,195.04,20,tertiary,Abbaseen Avenue,yes
+132,82,81,14.03,1,tertiary,واپڈا ٹاؤن,no
+133,82,103,523.95,54,tertiary,واپڈا ٹاؤن,no
+134,83,88,55.65,6,tertiary,Abbaseen Avenue,yes
+135,84,76,198.11,12,primary,Jinnah Avenue,yes
+136,84,80,66.95,7,tertiary,Tarbela Avenue,no
+137,85,82,12.30,1,tertiary,Abbaseen Avenue,yes
+138,86,87,21.61,2,tertiary,WAPDA Town,no
+139,86,91,285.28,29,tertiary,WAPDA Town,no
+140,87,86,21.61,2,tertiary,WAPDA Town,no
+141,87,95,351.94,36,tertiary,WAPDA Town,no
+142,87,114,301.85,31,tertiary,WAPDA Avenue,yes
+143,88,91,11.72,1,tertiary,Abbaseen Avenue,yes
+144,89,69,274.08,28,tertiary,WAPDA Town,no
+145,89,78,758.13,78,tertiary,واپڈا ٹاؤن,no
+146,89,81,710.82,73,tertiary,واپڈا ٹاؤن,no
+147,89,93,24.57,3,tertiary,WAPDA Town,no
+148,90,85,51.70,5,tertiary,Abbaseen Avenue,yes
+149,91,86,285.28,29,tertiary,WAPDA Town,no
+150,91,92,14.59,2,tertiary,NESPAK Road,no
+151,91,110,204.12,21,tertiary,Abbaseen Avenue,yes
+152,92,90,14.22,1,tertiary,Abbaseen Avenue,yes
+153,92,91,14.59,2,tertiary,NESPAK Road,no
+154,92,115,523.69,54,tertiary,NESPAK Road,no
+155,93,89,24.57,3,tertiary,WAPDA Town,no
+156,93,94,38.72,4,tertiary,WAPDA Town,no
+157,94,93,38.72,4,tertiary,WAPDA Town,no
+158,94,95,26.21,3,tertiary,WAPDA Town,no
+159,95,87,351.94,36,tertiary,WAPDA Town,no
+160,95,94,26.21,3,tertiary,WAPDA Town,no
+161,95,99,455.49,47,tertiary,WAPDA Town,no
+162,95,135,498.95,51,tertiary,WAPDA Town,no
+163,96,16,1218.64,125,tertiary,Tehaty Road,no
+164,96,117,154.96,16,tertiary,Tehaty Road,no
+165,97,55,609.98,49,secondary,,yes
+166,97,77,779.49,80,tertiary,Tariq Ismail Road,no
+167,98,105,108.36,11,tertiary,Tariq Ismail Road,no
+168,98,263,1727.62,138,secondary,,yes
+169,99,95,455.49,47,tertiary,WAPDA Town,no
+170,99,118,197.03,20,tertiary,,no
+171,100,102,10.99,1,tertiary,Hassan Basri Road,no
+172,100,128,583.10,47,secondary,Madar-e-Millat Road,yes
+173,101,107,760.86,78,tertiary,,no
+174,102,100,10.99,1,tertiary,Hassan Basri Road,no
+175,102,108,553.72,44,secondary,Madar-e-Millat Road,yes
+176,102,144,445.84,46,tertiary,Hassan Basri Road,no
+177,103,62,440.01,45,tertiary,Jhelum Road,no
+178,103,82,523.95,54,tertiary,واپڈا ٹاؤن,no
+179,103,106,8.74,1,tertiary,Jhelum Road,no
+180,104,44,743.36,59,secondary,College Road,yes
+181,104,107,12.96,1,tertiary,,no
+182,105,98,108.36,11,tertiary,Tariq Ismail Road,no
+183,106,103,8.74,1,tertiary,Jhelum Road,no
+184,106,113,58.76,6,tertiary,Jehlum Road,no
+185,107,101,760.86,78,tertiary,,no
+186,107,104,12.96,1,tertiary,,no
+187,107,134,316.54,25,secondary,College Road,yes
+188,108,125,180.13,14,secondary,Madar-e-Millat Road,yes
+189,109,100,591.04,47,secondary,Madar-e-Millat Road,yes
+190,110,112,19.37,2,tertiary,,yes
+191,111,92,199.85,21,tertiary,Abbaseen Avenue,yes
+192,111,110,14.79,2,tertiary,,yes
+193,112,86,289.72,30,tertiary,واپڈا ایونیو,yes
+194,112,114,16.60,2,tertiary,,yes
+195,113,106,58.76,6,tertiary,Jehlum Road,no
+196,113,115,10.42,1,tertiary,Jhelum Road,no
+197,114,121,48.13,5,tertiary,,yes
+198,115,92,523.69,54,tertiary,NESPAK Road,no
+199,115,113,10.42,1,tertiary,Jhelum Road,no
+200,115,126,589.44,61,tertiary,NESPAK Road,no
+201,115,140,429.87,44,tertiary,Jhelum Road,no
+202,116,46,687.60,71,tertiary,Bagrian Road,no
+203,116,124,103.50,11,tertiary,Bagrian Road,no
+204,116,132,843.09,87,tertiary,Muhammad Hussain Road,no
+205,117,96,154.96,16,tertiary,Tehaty Road,no
+206,117,159,755.28,78,tertiary,Burgen Road,no
+207,117,182,613.17,63,tertiary,Kot Lakhpat Industrial Estate Road,no
+208,118,99,197.03,20,tertiary,,no
+209,119,159,405.49,42,tertiary,Shan Road,no
+210,120,111,73.63,8,tertiary,,yes
+211,121,122,11.46,1,tertiary,,yes
+212,121,135,277.88,29,tertiary,Abbaseen Avenue,yes
+213,122,123,44.16,5,tertiary,,yes
+214,123,120,15.58,2,tertiary,,yes
+215,123,150,420.10,43,tertiary,WAPDA Avenue,yes
+216,124,116,103.50,11,tertiary,Bagrian Road,no
+217,124,128,89.28,9,tertiary,Bagrian Road,no
+218,125,138,322.04,33,tertiary,Green Town Main Road,no
+219,125,190,560.65,45,secondary,Madar-e-Millat Road,yes
+220,126,115,589.44,61,tertiary,NESPAK Road,no
+221,126,127,13.52,1,tertiary,NESPAK Road,no
+222,126,141,170.32,18,tertiary,NESPAK Rd,yes
+223,127,126,13.52,1,tertiary,NESPAK Road,no
+224,127,152,1004.37,103,tertiary,NESPAK Road,no
+225,128,124,89.28,9,tertiary,Bagrian Road,no
+226,128,168,682.30,55,secondary,Madar-e-Millat Road,yes
+227,129,102,584.22,47,secondary,Madar-e-Millat Road,yes
+228,130,129,14.73,1,secondary,Madar-e-Millat Road,yes
+229,130,179,369.83,38,tertiary,,yes
+230,131,122,225.70,23,tertiary,Abbaseen Avenue,yes
+231,131,157,234.72,24,tertiary,,no
+232,132,116,843.09,87,tertiary,Muhammad Hussain Road,no
+233,132,136,147.68,15,tertiary,Muhammad Hussain Road,no
+234,133,104,317.01,25,secondary,College Road,yes
+235,133,134,13.65,1,primary,Nazaria-e-Pakistan Avenue,yes
+236,134,137,18.37,1,secondary,College Road,yes
+237,134,139,171.99,12,primary,Nazaria-e-Pakistan Avenue,yes
+238,135,95,498.95,51,tertiary,WAPDA Town,no
+239,135,163,383.77,39,tertiary,Abbaseen Avenue,yes
+240,136,132,147.68,15,tertiary,Muhammad Hussain Road,no
+241,136,133,21.47,2,secondary,College Road,yes
+242,137,136,13.10,1,primary,Nazaria-e-Pakistan Avenue,yes
+243,137,156,147.82,12,secondary,College Road,yes
+244,138,125,322.04,33,tertiary,Green Town Main Road,no
+245,138,144,152.50,16,tertiary,Green Town Main Road,no
+246,138,205,548.84,56,tertiary,Sunday Bazaar Road,no
+247,139,145,47.66,3,primary,Nazaria-e-Pakistan Avenue,yes
+248,140,115,429.87,44,tertiary,Jhelum Road,no
+249,140,120,368.96,38,tertiary,WAPDA Avenue,yes
+250,141,147,57.65,6,tertiary,WAPDA Town,yes
+251,142,137,154.94,11,primary,Nazaria-e-Pakistan Avenue,yes
+252,143,127,172.68,18,tertiary,NESPAK Rd,yes
+253,143,141,12.41,1,tertiary,WAPDA Town,yes
+254,144,102,445.84,46,tertiary,Hassan Basri Road,no
+255,144,138,152.50,16,tertiary,Green Town Main Road,no
+256,144,166,337.14,35,tertiary,Green Town Main Road,no
+257,145,152,32.72,2,primary,Nazaria-e-Pakistan Avenue,yes
+258,146,142,49.40,4,primary,Nazaria-e-Pakistan Avenue,yes
+259,147,151,13.66,1,tertiary,WAPDA Town,yes
+260,147,201,548.51,56,tertiary,Ravi Avenue,yes
+261,148,143,35.86,4,tertiary,WAPDA Town,yes
+262,149,148,8.00,1,tertiary,WAPDA Town,yes
+263,150,181,257.67,27,tertiary,Chenab Avenue,no
+264,150,203,514.69,53,tertiary,WAPDA Avenue,yes
+265,151,153,24.56,3,tertiary,WAPDA Town,yes
+266,152,127,1004.37,103,tertiary,NESPAK Road,no
+267,152,215,748.07,54,primary,Nazaria-e-Pakistan Avenue,yes
+268,153,149,8.00,1,tertiary,WAPDA Town,yes
+269,153,217,661.32,68,tertiary,Sutlej Avenue,yes
+270,154,146,27.44,2,primary,Nazaria-e-Pakistan Avenue,yes
+271,155,136,147.21,12,secondary,College Road,yes
+272,155,168,382.30,39,tertiary,Chaudhry Rehmat Ali Road,no
+273,156,162,72.65,6,secondary,College Road,yes
+274,157,131,234.72,24,tertiary,,no
+275,157,181,215.03,22,tertiary,,no
+276,158,155,6.72,1,secondary,College Road,yes
+277,159,117,755.28,78,tertiary,Burgen Road,no
+278,159,119,405.49,42,tertiary,Shan Road,no
+279,159,164,182.47,19,tertiary,Burgen Road,no
+280,159,183,183.65,19,tertiary,Shan Road,no
+281,160,154,92.48,7,primary,Nazaria-e-Pakistan Avenue,yes
+282,161,158,66.73,5,secondary,College Road,yes
+283,162,191,198.17,16,secondary,College Road,yes
+284,163,84,1090.20,65,primary,Jinnah Avenue,yes
+285,164,109,562.88,45,secondary,Madar-e-Millat Road,yes
+286,164,159,182.47,19,tertiary,Burgen Road,no
+287,165,171,64.64,4,primary,Jinnah Avenue,yes
+288,165,216,519.23,37,primary,Abdul Sattar Edhi Road,yes
+289,166,144,337.14,35,tertiary,Green Town Main Road,no
+290,166,185,241.02,25,tertiary,Green Town Main Road,no
+291,167,130,637.94,51,secondary,Madar-e-Millat Road,yes
+292,168,155,382.30,39,tertiary,Chaudhry Rehmat Ali Road,no
+293,168,169,19.71,2,tertiary,Chaudhry Rehmat Ali Road,no
+294,168,174,80.89,6,secondary,,yes
+295,169,167,15.59,1,secondary,Madar-e-Millat Road,yes
+296,169,168,19.71,2,tertiary,Chaudhry Rehmat Ali Road,no
+297,169,170,30.83,2,tertiary,Chaudhry Rehmat Ali Road,yes
+298,170,167,21.53,1,tertiary,Chaudhry Rehmat Ali Road,yes
+299,170,199,418.91,25,tertiary,Chaudhry Rehmat Ali Road,no
+300,171,260,1261.17,76,primary,Jinnah Avenue,yes
+301,172,131,437.33,45,tertiary,Abbaseen Avenue,yes
+302,172,163,92.72,6,primary,Jinnah Avenue,yes
+303,173,169,61.86,5,secondary,,yes
+304,174,177,18.96,2,tertiary,,no
+305,174,189,206.99,17,secondary,,yes
+306,175,129,370.19,38,tertiary,,yes
+307,175,179,18.47,2,tertiary,,no
+308,176,173,12.37,1,secondary,,yes
+309,177,174,18.96,2,tertiary,,no
+310,177,176,6.26,1,secondary,Madre Millat Road,yes
+311,177,180,24.78,3,tertiary,Civil Defence Road,yes
+312,178,173,12.98,1,tertiary,Civil Defence Road,yes
+313,179,175,18.47,2,tertiary,,no
+314,179,186,70.10,7,tertiary,,yes
+315,179,199,393.28,40,tertiary,,no
+316,180,178,3.61,1,tertiary,Civil Defence Road,yes
+317,180,237,862.42,89,tertiary,Civil Defence Road,no
+318,181,150,257.67,27,tertiary,Chenab Avenue,no
+319,181,157,215.03,22,tertiary,,no
+320,181,200,281.89,29,tertiary,Chenab Avenue,no
+321,182,117,613.17,63,tertiary,Kot Lakhpat Industrial Estate Road,no
+322,183,159,183.65,19,tertiary,Shan Road,no
+323,183,184,12.74,1,tertiary,Shan Road,no
+324,183,188,185.51,19,tertiary,,yes
+325,184,183,12.74,1,tertiary,Shan Road,no
+326,184,289,1246.85,128,tertiary,Jalsonic Road,no
+327,185,166,241.02,25,tertiary,Green Town Main Road,no
+328,185,175,70.82,7,tertiary,,yes
+329,185,186,16.98,2,tertiary,Green Town Main Road,no
+330,186,185,16.98,2,tertiary,Green Town Main Road,no
+331,186,208,241.04,25,tertiary,,yes
+332,187,171,160.85,12,primary,Abul Sattar Eidhi Road,yes
+333,188,164,166.35,13,secondary,Madar-e-Millat Road,yes
+334,188,190,13.67,1,tertiary,,yes
+335,189,161,193.64,15,secondary,College Road,yes
+336,189,191,15.31,1,secondary,,yes
+337,190,195,27.58,2,secondary,Madar-e-Millat Road,yes
+338,191,194,17.08,1,secondary,College Road,yes
+339,191,224,774.92,80,tertiary,Sutlej Avenue,yes
+340,192,177,221.33,18,secondary,Madre Millat Road,yes
+341,192,189,17.19,1,secondary,College Road,yes
+342,193,184,183.55,19,tertiary,Rai Shehbaz Siddique Road,yes
+343,193,188,23.85,2,secondary,Madar-e-Millat Road,yes
+344,193,195,13.09,1,tertiary,Rai Shehbaz Siddique Road,no
+345,194,192,15.32,1,secondary,,yes
+346,194,254,775.72,62,secondary,College Road,yes
+347,195,193,13.09,1,tertiary,Rai Shehbaz Siddique Road,no
+348,195,212,1111.52,114,tertiary,Rai Shehbaz Siddique Road,no
+349,195,255,776.85,62,secondary,Madar-e-Millat Road,yes
+350,196,194,68.68,7,tertiary,Sutlej Avenue,yes
+351,197,200,54.69,6,tertiary,Shadewal Road,no
+352,198,214,155.28,16,tertiary,,no
+353,199,170,418.91,25,tertiary,Chaudhry Rehmat Ali Road,no
+354,199,179,393.28,40,tertiary,,no
+355,199,209,158.90,10,tertiary,Chaudhry Rehmat Ali Road,no
+356,200,181,281.89,29,tertiary,Chenab Avenue,no
+357,200,197,54.69,6,tertiary,Shadewal Road,no
+358,200,227,467.03,48,tertiary,Shadewal Road,no
+359,201,140,565.41,58,tertiary,WAPDA Avenue,yes
+360,202,151,548.61,56,tertiary,Ravi Avenue,yes
+361,202,201,15.71,2,tertiary,WAPDA Avenue,yes
+362,203,204,12.14,1,tertiary,WAPDA Avenue,yes
+363,203,232,458.08,47,tertiary,Beas Avenue,yes
+364,204,249,667.33,69,tertiary,WAPDA Avenue,yes
+365,205,138,548.84,56,tertiary,Sunday Bazaar Road,no
+366,206,196,314.44,32,tertiary,Sutlej Avenue,yes
+367,206,246,481.45,50,tertiary,صدیق اکبر اسٹریٹ,no
+368,207,185,245.98,25,tertiary,,yes
+369,208,211,23.44,2,tertiary,,yes
+370,209,199,158.90,10,tertiary,Chaudhry Rehmat Ali Road,no
+371,209,213,14.97,1,tertiary,Chaudhry Rehmat Ali Road,no
+372,210,207,23.51,2,tertiary,,yes
+373,211,221,86.85,9,tertiary,,yes
+374,212,195,1111.52,114,tertiary,Rai Shehbaz Siddique Road,no
+375,212,210,11.24,1,tertiary,,yes
+376,213,209,14.97,1,tertiary,Chaudhry Rehmat Ali Road,no
+377,213,231,256.40,15,tertiary,چوہدری رحمت علی روڈ,no
+378,214,198,155.28,16,tertiary,,no
+379,214,284,908.26,93,tertiary,,no
+380,215,148,661.56,68,tertiary,Sutlej Avenue,yes
+381,215,217,15.01,1,primary,Nazaria-e-Pakistan Avenue,yes
+382,216,229,222.88,16,primary,Abdul Sattar Edhi Road,yes
+383,217,223,117.10,8,primary,Nazaria-e-Pakistan Avenue,yes
+384,218,160,672.82,48,primary,Nazaria-e-Pakistan Avenue,yes
+385,219,218,14.95,1,primary,Nazaria-e-Pakistan Avenue,yes
+386,219,220,11.53,1,tertiary,Sutlej Avenue,yes
+387,220,226,275.47,28,tertiary,Sutlej Avenue,yes
+388,221,222,7.30,1,tertiary,,yes
+389,221,231,298.33,31,tertiary,,yes
+390,222,267,601.36,62,tertiary,,yes
+391,223,241,403.35,29,primary,Nazaria-e-Pakistan Avenue,yes
+392,224,218,272.17,28,tertiary,Sutlej Avenue,yes
+393,224,226,14.47,1,tertiary,,no
+394,225,187,474.29,34,primary,Abdul Sattar Edhi Road,yes
+395,225,239,251.62,26,tertiary,Architect Avenue,no
+396,226,206,398.28,41,tertiary,Sutlej Avenue,yes
+397,226,224,14.47,1,tertiary,,no
+398,226,244,274.35,28,tertiary,,no
+399,227,200,467.03,48,tertiary,Shadewal Road,no
+400,228,204,385.28,40,tertiary,Beas Avenue,yes
+401,229,261,530.65,38,primary,Abdul Sattar Edhi Road,yes
+402,230,232,12.53,1,tertiary,Shadewal Road,no
+403,230,235,48.56,5,tertiary,,yes
+404,231,213,256.40,15,tertiary,چوہدری رحمت علی روڈ,no
+405,231,222,297.82,31,tertiary,,yes
+406,231,233,14.79,2,tertiary,,no
+407,231,313,1001.37,60,tertiary,چوہدری رحمت علی روڈ,no
+408,232,230,12.53,1,tertiary,Shadewal Road,no
+409,232,234,12.86,1,tertiary,Shadewal Road,no
+410,233,231,14.79,2,tertiary,,no
+411,233,236,35.67,4,tertiary,,no
+412,234,228,72.80,7,tertiary,Beas Avenue,yes
+413,234,232,12.86,1,tertiary,Shadewal Road,no
+414,234,266,647.56,67,tertiary,Shadewal Road,no
+415,235,172,903.89,54,primary,Jinnah Avenue,yes
+416,236,233,35.67,4,tertiary,,no
+417,236,237,13.66,1,tertiary,,no
+418,237,180,862.42,89,tertiary,Civil Defence Road,no
+419,237,236,13.66,1,tertiary,,no
+420,237,252,608.35,63,tertiary,,yes
+421,237,268,459.97,47,tertiary,Civil Defence Road,no
+422,238,230,48.59,5,tertiary,,yes
+423,238,235,18.92,1,primary,Jinnah Avenue,yes
+424,239,225,251.62,26,tertiary,Architect Avenue,no
+425,239,286,625.12,64,tertiary,Architect Avenue,yes
+426,240,244,599.20,62,tertiary,,no
+427,241,202,665.32,68,tertiary,WAPDA Avenue,yes
+428,241,243,48.13,3,primary,Nazaria-e-Pakistan Avenue,yes
+429,242,219,525.34,38,primary,Nazaria-e-Pakistan Avenue,yes
+430,243,249,42.34,3,primary,Nazaria-e-Pakistan Avenue,yes
+431,244,226,274.35,28,tertiary,,no
+432,244,240,599.20,62,tertiary,,no
+433,244,245,201.82,21,tertiary,,no
+434,244,299,564.29,58,tertiary,,no
+435,245,244,201.82,21,tertiary,,no
+436,245,246,363.52,37,tertiary,,no
+437,246,206,481.45,50,tertiary,صدیق اکبر اسٹریٹ,no
+438,246,245,363.52,37,tertiary,,no
+439,246,247,52.03,5,tertiary,,no
+440,247,246,52.03,5,tertiary,,no
+441,247,297,548.17,56,tertiary,Davis Street,no
+442,248,242,45.06,3,primary,Nazaria-e-Pakistan Avenue,yes
+443,249,291,686.65,49,primary,Nazaria-e-Pakistan Avenue,yes
+444,250,248,29.34,2,primary,Nazaria-e-Pakistan Avenue,yes
+445,250,364,1535.81,123,secondary,PIA Main Boulevard,yes
+446,251,265,416.39,43,tertiary,Jaat Road,no
+447,251,281,395.37,41,tertiary,Rana Road,no
+448,252,192,776.45,62,secondary,College Road,yes
+449,252,254,15.19,2,tertiary,,yes
+450,253,193,778.62,62,secondary,Madar-e-Millat Road,yes
+451,253,255,13.65,1,tertiary,Shah Jilani Road,yes
+452,254,257,9.34,1,secondary,College Road,yes
+453,255,259,18.09,1,secondary,Madar-e-Millat Road,yes
+454,255,281,634.98,65,tertiary,Shah Jilani Road,yes
+455,256,237,608.16,63,tertiary,,yes
+456,256,252,8.39,1,secondary,College Road,yes
+457,257,256,15.12,2,tertiary,,yes
+458,257,294,460.76,37,secondary,College Road,yes
+459,258,253,17.76,1,secondary,Madar-e-Millat Road,yes
+460,259,258,13.82,1,tertiary,Shah Jilani Road,yes
+461,259,296,464.27,37,secondary,Madar-e-Millat Road,yes
+462,260,271,134.25,8,primary,Jinnah Avenue,yes
+463,260,283,628.06,65,tertiary,Airline Boulevard,no
+464,261,97,1719.17,138,secondary,,yes
+465,261,263,18.14,1,primary,Abdul Sattar Edhi Road,yes
+466,262,225,641.58,46,primary,Abdul Sattar Edhi Road,yes
+467,262,261,13.86,1,secondary,,yes
+468,263,264,13.67,1,secondary,,yes
+469,263,284,569.94,41,primary,Abdul Sattar Edhi Road,yes
+470,264,262,16.73,1,primary,Abdul Sattar Edhi Road,yes
+471,265,212,679.18,70,tertiary,,yes
+472,265,251,416.39,43,tertiary,Jaat Road,no
+473,265,267,18.51,2,tertiary,Jaat Road,no
+474,266,234,647.56,67,tertiary,Shadewal Road,no
+475,267,265,18.51,2,tertiary,Jaat Road,no
+476,267,302,395.73,41,tertiary,,yes
+477,268,237,459.97,47,tertiary,Civil Defence Road,no
+478,268,293,647.50,67,tertiary,,no
+479,268,317,542.33,56,tertiary,Civil Defence Road,no
+480,270,307,441.16,45,tertiary,Shadewal Road,yes
+481,271,277,82.21,5,primary,Jinnah Avenue,yes
+482,272,238,475.53,29,primary,Jinnah Avenue,yes
+483,273,272,5.63,1,primary,Jinnah Avenue,yes
+484,274,287,283.01,29,tertiary,Depot Road,no
+485,275,278,62.14,6,tertiary,Jan Muhammad Road,no
+486,275,283,76.66,8,tertiary,2nd Avenue,no
+487,276,333,1287.59,116,tertiary,Minhaj Ul Quran University Road,yes
+488,277,335,608.85,37,primary,Jinnah Avenue,yes
+489,278,275,62.14,6,tertiary,Jan Muhammad Road,no
+490,278,286,208.38,21,tertiary,Jan Muhammad Road,no
+491,279,273,66.72,4,primary,Jinnah Avenue,yes
+492,281,251,395.37,41,tertiary,Rana Road,no
+493,281,282,16.18,2,tertiary,Rana Road,no
+494,281,301,423.82,44,tertiary,Shah Jilani Road,yes
+495,282,259,634.86,65,tertiary,Shah Jilani Road,yes
+496,282,281,16.18,2,tertiary,Rana Road,no
+497,283,260,628.06,65,tertiary,Airline Boulevard,no
+498,283,275,76.66,8,tertiary,2nd Avenue,no
+499,283,290,70.85,7,tertiary,دوسری ایونیو,no
+500,284,214,908.26,93,tertiary,,no
+501,284,325,419.15,30,primary,Abdul Sattar Edhi Road,yes
+502,285,250,611.29,44,primary,Nazaria-e-Pakistan Avenue,yes
+503,286,239,628.16,65,tertiary,Architect Avenue,yes
+504,286,278,208.38,21,tertiary,Jan Muhammad Road,no
+505,286,318,668.20,69,tertiary,Jan Muhammad Road,yes
+506,287,274,283.01,29,tertiary,Depot Road,no
+507,287,289,18.34,2,tertiary,Depot Road,no
+508,287,341,584.18,60,tertiary,Qaid e Azam Boulevard,no
+509,288,242,655.67,52,secondary,PIA Main Boulevard,yes
+510,289,184,1246.85,128,tertiary,Jalsonic Road,no
+511,289,287,18.34,2,tertiary,Depot Road,no
+512,289,292,98.21,10,tertiary,Depot Road,no
+513,290,283,70.85,7,tertiary,دوسری ایونیو,no
+514,290,305,132.88,14,tertiary,2nd Avenue,no
+515,291,310,170.28,12,primary,Nazaria-e-Pakistan Avenue,yes
+516,292,289,98.21,10,tertiary,Depot Road,no
+517,292,295,82.72,9,tertiary,Depot Road,yes
+518,293,256,459.02,37,secondary,College Road,yes
+519,293,268,647.50,67,tertiary,,no
+520,293,294,17.87,2,tertiary,,no
+521,294,293,17.87,2,tertiary,,no
+522,294,345,539.02,43,secondary,College Road,yes
+523,295,258,464.62,37,secondary,Madar-e-Millat Road,yes
+524,295,296,13.68,1,secondary,Ali Road,yes
+525,296,300,11.21,1,secondary,Madar-e-Millat Road,yes
+526,296,358,1290.49,103,secondary,Ali Road,yes
+527,297,247,548.17,56,tertiary,Davis Street,no
+528,298,292,82.47,8,tertiary,Depot Road,yes
+529,298,295,12.41,1,secondary,Madar-e-Millat Road,yes
+530,299,244,564.29,58,tertiary,,no
+531,299,308,111.52,11,tertiary,,no
+532,300,298,14.48,1,secondary,Ali Road,yes
+533,300,375,677.12,54,secondary,Madar-e-Millat Road,yes
+534,301,265,394.84,41,tertiary,,yes
+535,301,302,15.55,2,tertiary,Shah Jilani Road,yes
+536,302,304,15.15,2,tertiary,,yes
+537,302,313,234.78,24,tertiary,Shah Jilani Road,yes
+538,303,282,424.15,44,tertiary,Shah Jilani Road,yes
+539,303,301,14.81,2,tertiary,,yes
+540,304,303,15.54,2,tertiary,Shah Jilani Road,yes
+541,305,290,132.88,14,tertiary,2nd Avenue,no
+542,305,332,350.40,36,tertiary,2nd Avenue,yes
+543,307,269,454.14,47,tertiary,Shadewal Road,yes
+544,307,362,516.49,53,tertiary,Shadewal Road,no
+545,308,288,224.56,18,secondary,PIA Main Boulevard,yes
+546,308,299,111.52,11,tertiary,,no
+547,309,326,319.47,14,primary,Raiwind Road,yes
+548,310,319,92.66,7,primary,Nazaria-e-Pakistan Avenue,yes
+549,310,712,141.43,34,service,Avenue 1 Khayaban-e-Jinnah (synthetic access link),no
+550,311,279,284.62,17,primary,Jinnah Avenue,yes
+551,312,285,249.32,18,primary,Nazaria-e-Pakistan Avenue,yes
+552,313,231,1001.37,60,tertiary,چوہدری رحمت علی روڈ,no
+553,313,314,14.56,1,tertiary,Chaudhry Rehmat Ali Road,no
+554,314,304,233.96,24,tertiary,Shah Jilani Road,yes
+555,314,313,14.56,1,tertiary,Chaudhry Rehmat Ali Road,no
+556,314,316,10.25,1,tertiary,,no
+557,314,333,260.69,16,tertiary,Chaudhry Rehmat Ali Road,no
+558,315,312,68.59,5,primary,Nazaria-e-Pakistan Avenue,yes
+559,316,314,10.25,1,tertiary,,no
+560,316,321,39.28,4,tertiary,,no
+561,317,268,542.33,56,tertiary,Civil Defence Road,no
+562,317,322,17.72,2,tertiary,Civil Defence Road,no
+563,317,343,680.84,70,tertiary,Shah Jilani Road,yes
+564,318,286,669.62,69,tertiary,Jan Muhammad Road,yes
+565,318,329,342.22,35,tertiary,Jan Muhammad Road,no
+566,319,357,406.36,29,primary,Nazaria-e-Pakistan Avenue,yes
+567,320,344,322.12,23,primary,Firdousi Avenue,yes
+568,321,316,39.28,4,tertiary,,no
+569,321,322,9.85,1,tertiary,,no
+570,322,317,17.72,2,tertiary,Civil Defence Road,no
+571,322,321,9.85,1,tertiary,,no
+572,322,338,258.00,27,tertiary,Civil Defence Road,no
+573,324,315,58.35,4,primary,Nazaria-e-Pakistan Avenue,yes
+574,325,306,327.63,15,primary,Raiwind Road,yes
+575,325,326,8.58,1,primary,Abdul Sattar Edhi Road,yes
+576,326,328,13.06,1,primary,Raiwind Road,yes
+577,326,372,416.86,30,primary,Abdul Sattar Edhi Road,yes
+578,327,264,986.49,71,primary,Abdul Sattar Edhi Road,yes
+579,327,325,13.06,1,primary,Raiwind Road,yes
+580,328,327,8.79,1,primary,Abdul Sattar Edhi Road,yes
+581,328,350,327.34,15,primary,Raiwind Road,yes
+582,329,318,342.22,35,tertiary,Jan Muhammad Road,no
+583,329,330,4.83,1,tertiary,Jan Muhammad Road,no
+584,330,329,4.83,1,tertiary,Jan Muhammad Road,no
+585,330,347,398.29,41,tertiary,Jan Muhammad Road,no
+586,330,384,380.26,39,tertiary,,yes
+587,331,305,347.07,36,tertiary,2nd Avenue,yes
+588,332,353,201.53,21,tertiary,2nd Avenue,yes
+589,333,314,260.69,16,tertiary,Chaudhry Rehmat Ali Road,no
+590,333,336,18.62,1,tertiary,Chaudhry Rehmat Ali Road,no
+591,334,311,317.20,19,primary,Jinnah Avenue,yes
+592,335,344,83.55,5,primary,Jinnah Avenue,yes
+593,336,280,1286.94,93,tertiary,Minhaj Ul Quran University Road,yes
+594,336,333,18.62,1,tertiary,Chaudhry Rehmat Ali Road,no
+595,336,337,18.14,2,tertiary,,no
+596,336,356,164.17,17,tertiary,Chaudhry Rehmat Ali Road,no
+597,337,336,18.14,2,tertiary,,no
+598,337,339,22.70,2,tertiary,,no
+599,338,322,258.00,27,tertiary,Civil Defence Road,no
+600,338,340,17.30,2,tertiary,Civil Defence Road,no
+601,338,390,694.60,71,tertiary,Minhaj Ul Quran Road,yes
+602,339,337,22.70,2,tertiary,,no
+603,339,340,19.30,2,tertiary,,no
+604,340,338,17.30,2,tertiary,Civil Defence Road,no
+605,340,339,19.30,2,tertiary,,no
+606,340,368,188.77,19,tertiary,Civil Defence Road,no
+607,341,287,584.18,60,tertiary,Qaid e Azam Boulevard,no
+608,342,323,277.89,20,primary,Firdousi Avenue,yes
+609,342,334,59.58,4,primary,Jinnah Avenue,yes
+610,343,293,540.92,43,secondary,College Road,yes
+611,343,345,14.92,2,tertiary,Shah Jilani Road,yes
+612,344,382,274.53,20,primary,Firdousi Avenue,yes
+613,345,348,11.60,1,tertiary,,yes
+614,345,349,11.84,1,secondary,College Road,yes
+615,346,322,681.87,70,tertiary,Shah Jilani Road,yes
+616,346,343,13.33,1,secondary,College Road,yes
+617,347,327,330.94,15,primary,Raiwind Road,yes
+618,347,330,398.29,41,tertiary,Jan Muhammad Road,no
+619,347,350,9.28,1,tertiary,Jan Muhammad Road,no
+620,348,349,12.11,1,tertiary,,yes
+621,348,388,1025.14,105,tertiary,,no
+622,349,346,15.36,2,tertiary,Shah Jilani Road,yes
+623,349,393,278.46,22,secondary,College Road,yes
+624,350,347,9.28,1,tertiary,Jan Muhammad Road,no
+625,350,588,2018.13,91,primary,Raiwind Road,yes
+626,351,331,199.43,21,tertiary,2nd Avenue,yes
+627,351,353,6.61,1,tertiary,,yes
+628,352,351,9.19,1,tertiary,,yes
+629,353,355,18.94,2,tertiary,,yes
+630,354,352,7.25,1,tertiary,,yes
+631,355,354,7.22,1,tertiary,,yes
+632,355,359,191.16,20,tertiary,2nd Avenue,yes
+633,356,336,164.17,17,tertiary,Chaudhry Rehmat Ali Road,no
+634,356,358,23.74,2,tertiary,Chaudhry Rehmat Ali Road,no
+635,357,354,205.68,21,tertiary,2nd Avenue,yes
+636,357,360,6.92,1,primary,Nazaria-e-Pakistan Avenue,yes
+637,358,356,23.74,2,tertiary,Chaudhry Rehmat Ali Road,no
+638,358,361,14.76,1,secondary,Ali Road,yes
+639,358,363,14.94,1,tertiary,Chaudhry Rehmat Ali Road,no
+640,359,360,18.10,2,tertiary,2nd Avenue,yes
+641,360,451,824.97,59,primary,Nazaria-e-Pakistan Avenue,yes
+642,361,366,29.38,2,secondary,Ali Road,yes
+643,362,307,516.49,53,tertiary,Shadewal Road,no
+644,362,422,451.52,46,tertiary,Shadewal Road,yes
+645,363,300,1289.67,103,secondary,Ali Road,yes
+646,363,358,14.94,1,tertiary,Chaudhry Rehmat Ali Road,no
+647,363,401,423.68,31,tertiary,Chaudhry Rehmat Ali Road,no
+648,364,369,18.61,2,tertiary,Al-Mansoor Road,yes
+649,364,370,23.94,2,secondary,PIA Main Boulevard,yes
+650,366,368,14.52,1,secondary,Ali Road,yes
+651,367,363,13.43,1,secondary,Ali Road,yes
+652,368,340,188.77,19,tertiary,Civil Defence Road,no
+653,368,373,14.28,1,tertiary,Civil Defence Road,no
+654,368,403,708.78,57,secondary,Ali Road,yes
+655,369,370,26.01,3,tertiary,Al-Mansoor Road,yes
+656,369,389,278.91,29,tertiary,Al-Mansoor Road,no
+657,370,381,70.84,6,secondary,PIA Main Boulevard,yes
+658,371,367,30.99,2,secondary,Ali Road,yes
+659,373,368,14.28,1,tertiary,Civil Defence Road,no
+660,373,371,13.58,1,secondary,Ali Road,yes
+661,373,400,267.68,28,tertiary,Civil Defence Road,no
+662,374,298,675.39,54,secondary,Madar-e-Millat Road,yes
+663,374,375,14.13,1,tertiary,Haider Road,yes
+664,375,377,7.17,1,secondary,Madar-e-Millat Road,yes
+665,375,380,71.21,7,tertiary,Haider Road,yes
+666,376,374,7.28,1,secondary,Madar-e-Millat Road,yes
+667,377,376,14.09,1,tertiary,Haider Road,yes
+668,377,407,346.26,28,secondary,Madar-e-Millat Road,yes
+669,378,328,433.95,31,primary,Abdul Sattar Edhi Road,yes
+670,379,365,61.01,6,tertiary,Shadewal Road,yes
+671,380,377,70.64,7,tertiary,Haider Road,yes
+672,380,418,846.14,87,tertiary,Haider Road,no
+673,381,385,11.05,1,secondary,PIA Main Boulevard,yes
+674,381,394,283.81,29,tertiary,Baig Road,yes
+675,382,411,479.36,35,primary,Firdousi Avenue,yes
+676,382,412,320.57,33,tertiary,,no
+677,383,329,380.26,39,tertiary,,yes
+678,383,384,6.29,1,tertiary,Nawab Town Main Road,yes
+679,384,387,7.70,1,tertiary,,yes
+680,384,397,562.28,58,tertiary,Nawab Town Main Road,yes
+681,385,445,770.41,62,secondary,PIA Main Boulevard,yes
+682,386,383,7.67,1,tertiary,,yes
+683,387,386,5.91,1,tertiary,Nawab Town Main Road,yes
+684,388,308,808.18,65,secondary,PIA Main Boulevard,yes
+685,388,348,1025.14,105,tertiary,,no
+686,389,369,278.91,29,tertiary,Al-Mansoor Road,no
+687,389,391,14.43,1,tertiary,Al-Mansoor Road,no
+688,390,346,258.04,21,secondary,College Road,yes
+689,391,389,14.43,1,tertiary,Al-Mansoor Road,no
+690,391,396,119.27,12,tertiary,,yes
+691,391,435,619.39,64,tertiary,Al-Mansoor Road,no
+692,392,340,696.28,72,tertiary,Minhaj Ul Quran Road,yes
+693,392,390,19.31,2,secondary,College Road,yes
+694,392,393,17.04,2,tertiary,منہاج القرآن روڈ,no
+695,393,392,17.04,2,tertiary,منہاج القرآن روڈ,no
+696,393,404,190.95,15,secondary,College Road,yes
+697,394,389,115.15,12,tertiary,Salman Nadwi Road,yes
+698,394,396,11.29,1,tertiary,Baig Road,yes
+699,395,385,282.89,29,tertiary,Baig Road,yes
+700,395,394,10.93,1,tertiary,Salman Nadwi Road,yes
+701,396,398,11.17,1,tertiary,,yes
+702,396,448,618.49,64,tertiary,Baig Road,yes
+703,397,347,322.72,15,primary,Raiwind Road,yes
+704,398,395,10.66,1,tertiary,Baig Road,yes
+705,398,442,525.77,54,tertiary,,yes
+706,399,387,565.91,58,tertiary,Nawab Town Main Road,yes
+707,399,397,6.48,1,primary,Raiwind Road,yes
+708,400,373,267.68,28,tertiary,Civil Defence Road,no
+709,400,423,195.73,20,tertiary,Civil Defence Road,no
+710,401,363,423.68,31,tertiary,Chaudhry Rehmat Ali Road,no
+711,401,424,360.17,26,tertiary,Chaudhry Rehmat Ali Road,no
+712,402,376,316.29,25,secondary,Madar-e-Millat Road,yes
+713,403,392,190.61,15,secondary,College Road,yes
+714,403,404,15.57,1,secondary,,yes
+715,404,406,11.61,1,secondary,,yes
+716,404,414,178.55,14,secondary,PIA Main Boulevard,yes
+717,405,373,709.97,57,secondary,Ali Road,yes
+718,405,403,11.28,1,secondary,,yes
+719,406,405,15.57,1,secondary,,yes
+720,406,455,436.89,35,secondary,College Road,yes
+721,408,324,742.84,53,primary,Nazaria-e-Pakistan Avenue,yes
+722,410,413,510.25,52,tertiary,Catchpole Avenue,yes
+723,411,419,58.28,4,primary,Firdousi Avenue,yes
+724,411,477,542.69,43,secondary,Johar Town Main Boulevard,yes
+725,412,382,320.57,33,tertiary,,no
+726,412,409,505.73,52,tertiary,Catchpole Avenue,yes
+727,412,413,13.83,1,tertiary,,no
+728,413,412,13.83,1,tertiary,,no
+729,413,474,506.93,52,tertiary,,no
+730,414,415,13.90,1,secondary,PIA Main Boulevard,yes
+731,415,416,8.89,1,secondary,PIA Main Boulevard,yes
+732,415,420,11.95,1,secondary,Ghazan Road,yes
+733,416,440,488.86,39,secondary,PIA Main Boulevard,yes
+734,417,406,179.67,14,secondary,PIA Main Boulevard,yes
+735,417,414,11.89,1,secondary,Ghazan Road,yes
+736,418,380,846.14,87,tertiary,Haider Road,no
+737,418,424,65.79,7,tertiary,Haider Road,no
+738,419,421,8.20,1,primary,Firdousi Avenue,yes
+739,420,417,14.05,1,secondary,PIA Main Boulevard,yes
+740,420,432,98.69,8,secondary,Ghazan Road,yes
+741,421,427,50.89,4,primary,Firdousi Avenue,yes
+742,422,342,868.65,63,primary,Firdousi Avenue,yes
+743,423,400,195.73,20,tertiary,Civil Defence Road,no
+744,423,430,423.08,44,tertiary,Abu Bakr Road,no
+745,423,431,124.55,13,tertiary,Abu Bakr Road,no
+746,424,401,360.17,26,tertiary,Chaudhry Rehmat Ali Road,no
+747,424,418,65.79,7,tertiary,Haider Road,no
+748,424,426,19.48,2,tertiary,Haider Road,no
+749,424,465,424.48,31,tertiary,Chaudhry Rehmat Ali Road,no
+750,425,379,399.79,41,tertiary,Shadewal Road,yes
+751,425,422,18.92,1,primary,Firdousi Avenue,yes
+752,426,424,19.48,2,tertiary,Haider Road,no
+753,426,428,18.60,2,tertiary,Haider Road,no
+754,427,429,15.91,1,primary,Firdousi Avenue,yes
+755,427,507,736.51,76,tertiary,Samsani Road,yes
+756,428,426,18.60,2,tertiary,Haider Road,no
+757,428,430,24.10,2,tertiary,Haider Road,no
+758,429,485,777.32,56,primary,Firdousi Avenue,yes
+759,430,423,423.08,44,tertiary,Abu Bakr Road,no
+760,430,428,24.10,2,tertiary,Haider Road,no
+761,430,463,380.60,39,tertiary,Abu Bakr Road,no
+762,431,423,124.55,13,tertiary,Abu Bakr Road,no
+763,431,433,96.22,8,secondary,Abu Bakr Road,yes
+764,432,480,402.73,32,secondary,Ghazan Road,yes
+765,432,520,962.64,99,tertiary,,no
+766,433,434,6.14,1,secondary,Abu Bakr Road,yes
+767,434,437,8.13,1,secondary,,yes
+768,434,454,482.54,39,secondary,Abu Bakr Road,yes
+769,435,391,619.39,64,tertiary,Al-Mansoor Road,no
+770,435,438,9.32,1,tertiary,,no
+771,436,431,95.88,8,secondary,Abu Bakr Road,yes
+772,436,433,8.17,1,secondary,,yes
+773,437,436,6.59,1,secondary,Abu Bakr Road,yes
+774,437,521,859.49,69,secondary,,yes
+775,438,425,151.25,11,primary,Firdousi Avenue,yes
+776,438,435,9.32,1,tertiary,,no
+777,439,395,526.61,54,tertiary,Salman Nadwi Road,yes
+778,439,442,12.03,1,tertiary,,yes
+779,440,388,726.42,58,secondary,PIA Main Boulevard,yes
+780,441,439,9.69,1,tertiary,Salman Nadwi Road,yes
+781,442,444,10.06,1,tertiary,,yes
+782,442,493,620.83,64,tertiary,,yes
+783,443,429,101.82,10,tertiary,Samsani Road,yes
+784,444,441,11.68,1,tertiary,,yes
+785,444,515,761.98,78,tertiary,,yes
+786,445,420,508.42,41,secondary,PIA Main Boulevard,yes
+787,446,447,22.05,2,tertiary,,no
+788,447,446,22.05,2,tertiary,,no
+789,447,453,114.38,12,tertiary,,yes
+790,447,459,328.90,34,tertiary,,no
+791,448,438,209.73,15,primary,Firdousi Avenue,yes
+792,449,408,431.17,31,primary,Nazaria-e-Pakistan Avenue,yes
+793,450,398,618.33,64,tertiary,Baig Road,yes
+794,450,448,12.47,1,primary,Firdousi Avenue,yes
+795,451,446,103.30,11,tertiary,,yes
+796,451,453,56.38,4,primary,Nazaria-e-Pakistan Avenue,yes
+797,452,449,49.83,4,primary,Nazaria-e-Pakistan Avenue,yes
+798,452,478,780.80,80,tertiary,Shah Alam Road,yes
+799,453,481,345.88,25,primary,Nazaria-e-Pakistan Avenue,yes
+800,454,405,438.19,35,secondary,College Road,yes
+801,454,455,16.25,1,secondary,Abu Bakr Road,yes
+802,455,457,11.45,1,secondary,College Road,yes
+803,455,471,351.32,28,secondary,Abu Bakr Road,yes
+804,456,437,482.62,39,secondary,Abu Bakr Road,yes
+805,456,454,9.84,1,secondary,College Road,yes
+806,457,456,16.24,1,secondary,Abu Bakr Road,yes
+807,457,544,858.26,69,secondary,College Road,yes
+808,458,399,553.14,25,primary,Raiwind Road,yes
+809,458,470,674.42,69,tertiary,Aitchison Road,no
+810,459,447,328.90,34,tertiary,,no
+811,459,462,700.57,72,tertiary,Sher Ali Road,no
+812,459,481,161.65,17,tertiary,,no
+813,460,417,370.46,30,secondary,Ghazan Road,yes
+814,461,443,228.44,23,tertiary,Samsani Road,yes
+815,462,459,700.57,72,tertiary,Sher Ali Road,no
+816,462,482,166.68,17,tertiary,Sher Ali Road,no
+817,463,430,380.60,39,tertiary,Abu Bakr Road,no
+818,463,469,44.38,5,tertiary,Abu Bakr Road,no
+819,463,494,554.21,57,tertiary,Town Ship,no
+820,464,460,34.94,3,secondary,Ghazan Road,yes
+821,464,472,87.64,9,tertiary,Malik Tufail Road,yes
+822,465,424,424.48,31,tertiary,Chaudhry Rehmat Ali Road,no
+823,465,466,14.51,1,tertiary,,no
+824,465,510,424.97,31,tertiary,Chaudhry Rehmat Ali Road,no
+825,466,465,14.51,1,tertiary,,no
+826,466,468,34.28,4,tertiary,,no
+827,467,461,50.49,5,tertiary,Samsani Road,yes
+828,468,466,34.28,4,tertiary,,no
+829,468,469,11.14,1,tertiary,,no
+830,469,463,44.38,5,tertiary,Abu Bakr Road,no
+831,469,468,11.14,1,tertiary,,no
+832,469,513,423.43,44,tertiary,Abu Bakr Road,no
+833,470,458,674.42,69,tertiary,Aitchison Road,no
+834,470,482,85.74,9,tertiary,Aitchison Road,no
+835,471,460,114.95,12,tertiary,Malik Tufail Road,yes
+836,471,472,11.74,1,secondary,Abu Bakr Road,yes
+837,472,475,10.76,1,tertiary,Malik Tufail Road,yes
+838,472,479,56.72,5,secondary,Abu Bakr Road,yes
+839,473,457,351.18,28,secondary,Abu Bakr Road,yes
+840,473,471,10.82,1,tertiary,Malik Tufail Road,yes
+841,474,413,506.93,52,tertiary,,no
+842,474,449,759.55,78,tertiary,Shah Alam Road,yes
+843,474,478,16.10,2,tertiary,,no
+844,475,473,11.92,1,secondary,Abu Bakr Road,yes
+845,475,556,844.88,87,tertiary,Malik Tufail Road,yes
+846,476,510,726.18,52,primary,Newtown Road,yes
+847,477,486,75.61,6,secondary,Johar Town Main Boulevard,yes
+848,478,474,16.10,2,tertiary,,no
+849,478,490,287.94,30,tertiary,Shah Alam Road,yes
+850,479,464,98.41,8,secondary,Ghazan Road,yes
+851,479,480,15.64,1,secondary,Abu Bakr Road,yes
+852,480,484,12.21,1,secondary,Ghazan Road,yes
+853,481,459,161.65,17,tertiary,,no
+854,481,636,1781.14,128,primary,Nazaria-e-Pakistan Avenue,yes
+855,482,462,166.68,17,tertiary,Sher Ali Road,no
+856,482,470,85.74,9,tertiary,Aitchison Road,no
+857,483,475,63.12,5,secondary,Abu Bakr Road,yes
+858,483,479,12.64,1,secondary,Ghazan Road,yes
+859,484,483,14.91,1,secondary,Abu Bakr Road,yes
+860,484,519,361.03,29,secondary,Ghazan Road,yes
+861,485,489,12.23,1,primary,Firdousi Avenue,yes
+862,485,496,164.12,17,tertiary,,yes
+863,486,474,286.43,29,tertiary,Shah Alam Road,yes
+864,486,490,17.08,1,secondary,Johar Town Main Boulevard,yes
+865,487,419,606.47,49,secondary,Johar Town Main Boulevard,yes
+866,487,486,16.10,2,tertiary,Shah Alam Road,yes
+867,488,487,9.71,1,tertiary,Shah Alam Road,yes
+868,489,582,1601.66,115,primary,Firdousi Avenue,yes
+869,490,491,16.02,2,tertiary,Shah Alam Road,yes
+870,490,514,269.49,22,secondary,Johar Town Main Boulevard,yes
+871,491,487,17.03,1,secondary,Johar Town Main Boulevard,yes
+872,491,492,9.70,1,tertiary,Shah Alam Road,yes
+873,493,450,526.06,38,primary,Firdousi Avenue,yes
+874,494,436,552.02,44,secondary,,yes
+875,494,463,554.21,57,tertiary,Town Ship,no
+876,495,444,621.14,64,tertiary,,yes
+877,495,493,10.71,1,primary,Firdousi Avenue,yes
+878,496,497,3.38,1,tertiary,,yes
+879,497,499,3.38,1,tertiary,,yes
+880,498,489,159.19,16,tertiary,,yes
+881,498,496,13.28,1,tertiary,,yes
+882,499,502,12.02,1,tertiary,,yes
+883,499,506,421.20,43,tertiary,Johar Town,yes
+884,500,514,558.01,57,tertiary,,no
+885,500,524,277.83,29,tertiary,,no
+886,501,491,116.13,9,secondary,Johar Town Main Boulevard,yes
+887,502,504,1.45,1,tertiary,,yes
+888,503,498,13.48,1,tertiary,,yes
+889,504,503,14.11,1,tertiary,,yes
+890,504,529,329.85,34,tertiary,,yes
+891,505,501,12.44,1,secondary,Johar Town Main Boulevard,yes
+892,505,509,309.80,32,tertiary,,yes
+893,506,467,344.58,35,tertiary,Samsani Road,yes
+894,506,507,13.10,1,tertiary,Johar Town,yes
+895,507,501,305.24,31,tertiary,Johar Town,yes
+896,507,509,10.33,1,tertiary,Samsani Road,yes
+897,508,502,421.36,43,tertiary,,yes
+898,508,506,10.35,1,tertiary,Samsani Road,yes
+899,509,508,12.87,1,tertiary,,yes
+900,509,537,329.12,34,tertiary,Samsani Road,yes
+901,510,465,424.97,31,tertiary,Chaudhry Rehmat Ali Road,no
+902,510,511,10.01,1,primary,Newtown Road,yes
+903,511,512,33.62,2,primary,,yes
+904,512,513,14.23,1,primary,Maulana Shaukat Ali Road,yes
+905,513,469,423.43,44,tertiary,Abu Bakr Road,no
+906,513,525,496.69,36,primary,Maulana Shaukat Ali Road,yes
+907,514,500,558.01,57,tertiary,,no
+908,514,540,275.42,22,secondary,Johar Town Main Boulevard,yes
+909,515,517,14.37,1,tertiary,,no
+910,515,522,131.39,14,tertiary,,yes
+911,516,452,914.43,66,primary,Nazaria-e-Pakistan Avenue,yes
+912,517,441,778.87,80,tertiary,Salman Nadwi Road,yes
+913,517,515,14.37,1,tertiary,,no
+914,517,520,466.70,48,tertiary,,no
+915,518,516,59.33,4,primary,Nazaria-e-Pakistan Avenue,yes
+916,518,549,550.58,44,secondary,Abdul Haq Road,yes
+917,519,520,230.68,24,tertiary,,no
+918,519,576,573.36,46,secondary,Ghazan Road,yes
+919,520,432,962.64,99,tertiary,,no
+920,520,517,466.70,48,tertiary,,no
+921,520,519,230.68,24,tertiary,,no
+922,521,534,151.93,12,secondary,,yes
+923,521,541,482.51,50,tertiary,,no
+924,523,517,132.34,14,tertiary,Salman Nadwi Road,yes
+925,524,500,277.83,29,tertiary,,no
+926,524,540,554.87,57,tertiary,,no
+927,524,551,279.50,29,tertiary,,no
+928,525,531,81.22,6,primary,Maulana Shaukat Ali Road,yes
+929,525,532,69.62,5,primary,,yes
+930,526,528,190.54,20,tertiary,,yes
+931,527,530,223.21,23,tertiary,,no
+932,527,564,277.32,29,tertiary,,no
+933,528,503,329.92,34,tertiary,,yes
+934,528,529,12.87,1,tertiary,,yes
+935,529,535,11.03,1,tertiary,,yes
+936,529,536,356.12,37,tertiary,,yes
+937,530,527,223.21,23,tertiary,,no
+938,531,494,459.45,37,secondary,,yes
+939,531,534,8.59,1,primary,Maulana Shaukat Ali Road,yes
+940,532,603,967.64,70,primary,,yes
+941,533,528,11.11,1,tertiary,,yes
+942,533,530,190.87,20,tertiary,,yes
+943,534,552,477.52,34,primary,Maulana Shaukat Ali Road,yes
+944,535,533,13.29,1,tertiary,,yes
+945,536,508,328.54,34,tertiary,Samsani Road,yes
+946,536,537,14.92,2,tertiary,,yes
+947,537,539,11.07,1,tertiary,Samsani Road,yes
+948,538,535,354.38,36,tertiary,,yes
+949,538,536,11.42,1,tertiary,Samsani Road,yes
+950,539,538,14.25,1,tertiary,,yes
+951,539,628,633.19,65,tertiary,Samsani Road,yes
+952,540,524,554.87,57,tertiary,,no
+953,540,542,14.61,2,tertiary,,no
+954,540,569,278.24,22,secondary,Johar Town Main Boulevard,yes
+955,541,456,860.20,69,secondary,College Road,yes
+956,541,521,482.51,50,tertiary,,no
+957,541,544,15.61,2,tertiary,,no
+958,542,505,416.07,33,secondary,Johar Town Main Boulevard,yes
+959,542,540,14.61,2,tertiary,,no
+960,542,543,8.41,1,tertiary,,no
+961,543,542,8.41,1,tertiary,,no
+962,544,541,15.61,2,tertiary,,no
+963,544,545,54.05,6,tertiary,,no
+964,544,553,149.43,12,secondary,College Road,yes
+965,545,544,54.05,6,tertiary,,no
+966,545,555,298.56,31,tertiary,,yes
+967,546,518,532.10,38,primary,Nazaria-e-Pakistan Avenue,yes
+968,546,571,826.89,85,tertiary,Al-Hussain Road,no
+969,547,516,529.22,42,secondary,Abdul Haq Road,yes
+970,547,549,16.91,2,tertiary,Expo Centre Road,yes
+971,548,547,16.75,1,secondary,Abdul Haq Road,yes
+972,549,550,17.22,1,secondary,Abdul Haq Road,yes
+973,549,571,190.71,20,tertiary,Expo Centre Road,yes
+974,550,548,16.55,2,tertiary,Expo Centre Road,yes
+975,550,565,342.39,27,secondary,Abdul Haq Road,yes
+976,551,524,279.50,29,tertiary,,no
+977,551,569,552.38,57,tertiary,,no
+978,552,554,7.67,1,primary,Maulana Shaukat Ali Road,yes
+979,553,558,7.42,1,secondary,College Road,yes
+980,554,541,155.63,12,secondary,College Road,yes
+981,554,558,14.85,1,primary,Maulana Shaukat Ali Road,yes
+982,555,473,845.06,87,tertiary,Malik Tufail Road,yes
+983,555,556,9.29,1,tertiary,,yes
+984,556,561,10.49,1,tertiary,Malik Tufail Road,yes
+985,556,575,417.14,43,tertiary,,yes
+986,557,559,6.79,1,tertiary,,no
+987,558,572,314.49,23,primary,Maulana Shaukat Ali Road,yes
+988,559,557,6.79,1,tertiary,,no
+989,559,562,632.11,65,tertiary,,no
+990,559,584,195.61,20,tertiary,,yes
+991,560,545,299.80,31,tertiary,,yes
+992,560,555,10.36,1,tertiary,Malik Tufail Road,yes
+993,561,560,9.29,1,tertiary,,yes
+994,561,568,110.84,11,tertiary,Malik Tufail Road,yes
+995,562,559,632.11,65,tertiary,,no
+996,562,564,16.35,2,tertiary,,no
+997,562,620,332.31,34,tertiary,,no
+998,563,548,406.29,33,secondary,Abdul Haq Road,yes
+999,564,527,277.32,29,tertiary,,no
+1000,564,562,16.35,2,tertiary,,no
+1001,564,566,260.17,27,tertiary,,no
+1002,565,583,555.64,44,secondary,Abdul Haq Road,yes
+1003,565,606,273.05,28,tertiary,Abu Dhar al-Ghifari Road,no
+1004,566,564,260.17,27,tertiary,,no
+1005,566,567,577.81,59,tertiary,,no
+1006,566,589,146.91,15,tertiary,,no
+1007,567,538,278.08,29,tertiary,Samsani Road,yes
+1008,567,566,577.81,59,tertiary,,no
+1009,568,574,70.68,7,tertiary,Malik Tufail Road,yes
+1010,569,551,552.38,57,tertiary,,no
+1011,569,596,134.91,11,secondary,Johar Town Main Boulevard,yes
+1012,570,546,270.18,19,primary,Nazaria-e-Pakistan Avenue,yes
+1013,570,616,945.03,97,tertiary,Fatima Road,no
+1014,571,546,826.89,85,tertiary,Al-Hussain Road,no
+1015,571,616,234.82,24,tertiary,Expo Centre Road,yes
+1016,572,560,178.36,18,tertiary,Malik Tufail Road,yes
+1017,572,574,10.66,1,primary,Maulana Shaukat Ali Road,yes
+1018,573,561,339.75,35,tertiary,,yes
+1019,574,607,190.77,14,primary,Maulana Shaukat Ali Road,yes
+1020,575,483,902.51,72,secondary,Ghazan Road,yes
+1021,576,577,6.14,1,secondary,Ghazan Road,yes
+1022,577,495,1469.14,106,primary,Firdousi Avenue,yes
+1023,578,563,440.10,35,secondary,Abdul Haq Road,yes
+1024,579,580,9.81,1,tertiary,Fatimiyyah Road,no
+1025,580,578,52.60,4,secondary,Abdul Haq Road,yes
+1026,580,579,9.81,1,tertiary,Fatimiyyah Road,no
+1027,580,583,16.12,2,tertiary,Fatimiyyah Road,no
+1028,581,573,72.01,7,tertiary,,yes
+1029,581,575,36.22,3,secondary,Ghazan Road,yes
+1030,582,592,77.49,6,primary,Firdousi Avenue,yes
+1031,583,580,16.12,2,tertiary,Fatimiyyah Road,no
+1032,583,598,280.33,22,secondary,Abdul Haq Road,yes
+1033,583,642,280.49,29,tertiary,Fatimiyyah Road,no
+1034,584,585,6.60,1,tertiary,Shofait to Wafaqi Colony,no
+1035,584,620,627.44,65,tertiary,Shofait to Wafaqi Colony,no
+1036,584,673,442.41,46,tertiary,,yes
+1037,585,559,193.03,20,tertiary,,yes
+1038,585,584,6.60,1,tertiary,Shofait to Wafaqi Colony,no
+1039,586,639,279.29,29,tertiary,,yes
+1040,587,567,133.75,14,tertiary,Samsani Road,yes
+1041,588,604,92.05,7,primary,,yes
+1042,588,609,146.48,7,primary,Raiwind Road,yes
+1043,589,566,146.91,15,tertiary,,no
+1044,589,625,208.23,21,tertiary,Shofait to Wafaqi Colony,no
+1045,590,577,119.29,9,primary,Firdousi Avenue,yes
+1046,590,581,38.26,3,secondary,Ghazan Road,yes
+1047,592,594,12.46,1,primary,Firdousi Avenue,yes
+1048,593,550,274.70,28,tertiary,Expo Centre Road,yes
+1049,593,606,340.04,35,tertiary,Minjah-ul-Hussain Road,no
+1050,594,615,246.90,18,primary,Firdousi Avenue,yes
+1051,596,580,280.42,22,secondary,Abdul Haq Road,yes
+1052,596,598,15.50,1,secondary,Johar Town Main Boulevard,yes
+1053,597,542,413.09,33,secondary,Johar Town Main Boulevard,yes
+1054,597,596,14.52,1,secondary,Abdul Haq Road,yes
+1055,598,602,14.75,1,secondary,Abdul Haq Road,yes
+1056,598,611,81.75,7,secondary,Johar Town Main Boulevard,yes
+1057,599,458,1211.82,55,primary,Raiwind Road,yes
+1058,599,604,53.09,2,primary,,yes
+1059,600,601,53.46,4,primary,,yes
+1060,601,599,41.57,2,primary,,yes
+1061,601,612,262.15,19,primary,,yes
+1062,602,597,15.51,1,secondary,Johar Town Main Boulevard,yes
+1063,602,631,485.87,39,secondary,Abdul Haq Road,yes
+1064,603,607,59.62,4,primary,,yes
+1065,604,609,81.80,4,primary,,yes
+1066,605,651,424.42,31,primary,,yes
+1067,606,565,273.05,28,tertiary,Abu Dhar al-Ghifari Road,no
+1068,606,593,340.04,35,tertiary,Minjah-ul-Hussain Road,no
+1069,606,642,555.08,57,tertiary,Minjah-ul-Hussain Road,no
+1070,606,663,272.50,28,tertiary,Abu Dhar al-Ghifari Road,no
+1071,607,629,104.26,8,primary,Maulana Shaukat Ali Road,yes
+1072,609,610,12.18,1,primary,,yes
+1073,610,591,162.22,13,secondary,Mohlanwal Road,yes
+1074,610,612,63.53,3,primary,,yes
+1075,611,665,257.26,21,secondary,Johar Town Main Boulevard,yes
+1076,612,608,53.50,2,trunk,National Highway,yes
+1077,612,621,64.42,5,primary,,yes
+1078,614,633,224.22,13,trunk,Thokar Niaz Baig Flyover,yes
+1079,615,617,18.09,1,primary,Firdousi Avenue,yes
+1080,615,643,234.38,24,tertiary,,yes
+1081,616,570,945.03,97,tertiary,Fatima Road,no
+1082,616,618,13.93,1,tertiary,Fatima Road,no
+1083,616,689,455.57,47,tertiary,Expo Centre Road,yes
+1084,617,632,159.68,11,primary,Firdousi Avenue,yes
+1085,618,593,150.50,15,tertiary,Expo Centre Road,yes
+1086,618,616,13.93,1,tertiary,Fatima Road,no
+1087,619,621,19.16,1,trunk,National Highway,yes
+1088,620,562,332.31,34,tertiary,,no
+1089,620,584,627.44,65,tertiary,Shofait to Wafaqi Colony,no
+1090,620,625,283.07,29,tertiary,Shofait to Wafaqi Colony,no
+1091,620,708,465.18,48,tertiary,,no
+1092,621,623,52.28,3,trunk,UBD Canal Bank Road Tokhar - M2 Link,yes
+1093,621,627,50.18,4,primary,Multan Road,yes
+1094,622,605,132.58,10,primary,,yes
+1095,623,627,13.59,1,tertiary,,no
+1096,623,637,136.54,8,trunk,UBD Canal Bank Road Tokhar - M2 Link,yes
+1097,624,613,218.89,13,trunk,Thokar Niaz Baig Flyover,yes
+1098,625,589,208.23,21,tertiary,Shofait to Wafaqi Colony,no
+1099,625,620,283.07,29,tertiary,Shofait to Wafaqi Colony,no
+1100,625,644,56.23,6,tertiary,Shofait to Wafaqi Colony,no
+1101,626,590,389.39,28,primary,Firdousi Avenue,yes
+1102,627,623,13.59,1,tertiary,,no
+1103,627,649,77.01,8,tertiary,,no
+1104,627,661,155.49,11,primary,Multan Road,yes
+1105,628,597,484.70,39,secondary,Abdul Haq Road,yes
+1106,628,631,13.81,1,tertiary,Samsani Road,yes
+1107,629,626,24.56,2,primary,Firdousi Avenue,yes
+1108,629,632,5.87,1,primary,Maulana Shaukat Ali Road,yes
+1109,630,587,236.54,24,tertiary,Samsani Road,yes
+1110,630,628,16.55,1,secondary,Abdul Haq Road,yes
+1111,631,634,16.50,1,secondary,Abdul Haq Road,yes
+1112,631,682,300.69,31,tertiary,Samsani Road,yes
+1113,632,711,422.85,30,primary,Maulana Shaukat Ali Road,yes
+1114,633,660,295.10,18,trunk,Thokar Niaz Baig Flyover,yes
+1115,634,630,13.80,1,tertiary,Samsani Road,yes
+1116,634,677,255.90,20,secondary,Abdul Haq Road,yes
+1117,635,622,51.85,4,primary,,yes
+1118,636,650,37.66,3,primary,Nazaria-e-Pakistan Avenue,yes
+1119,637,635,21.37,2,primary,,yes
+1120,637,662,500.01,30,trunk,UBD Canal Bank Road Tokhar - M2 Link,yes
+1121,638,595,249.22,26,tertiary,,yes
+1122,638,639,11.49,1,tertiary,,yes
+1123,639,648,35.51,4,tertiary,,yes
+1124,640,638,10.11,1,tertiary,,yes
+1125,641,570,386.22,28,primary,Nazaria-e-Pakistan Avenue,yes
+1126,642,583,280.49,29,tertiary,Fatimiyyah Road,no
+1127,642,606,555.08,57,tertiary,Minjah-ul-Hussain Road,no
+1128,642,668,143.04,15,tertiary,Fatimiyyah Road,no
+1129,643,640,13.05,1,tertiary,,yes
+1130,644,625,56.23,6,tertiary,Shofait to Wafaqi Colony,no
+1131,644,676,579.87,60,tertiary,Shofait to Wafaqi Colony,no
+1132,645,617,245.29,25,tertiary,,yes
+1133,645,643,13.11,1,tertiary,,yes
+1134,646,618,113.21,12,tertiary,Expo Centre Road,yes
+1135,646,663,341.70,35,tertiary,Ibn-e-Ali Road,no
+1136,647,624,294.32,18,trunk,Thokar Niaz Baig Flyover,yes
+1137,648,652,15.02,2,tertiary,,yes
+1138,648,672,316.46,33,tertiary,,yes
+1139,649,627,77.01,8,tertiary,,no
+1140,649,655,44.97,5,tertiary,,no
+1141,650,654,23.05,2,primary,Nazaria-e-Pakistan Avenue,yes
+1142,651,657,16.83,1,primary,,yes
+1143,652,656,16.86,2,tertiary,,yes
+1144,653,645,34.82,4,tertiary,,yes
+1145,654,600,454.98,33,primary,,yes
+1146,654,657,15.29,1,primary,Nazaria-e-Pakistan Avenue,yes
+1147,655,649,44.97,5,tertiary,,no
+1148,656,653,12.34,1,tertiary,,yes
+1149,656,709,334.81,34,tertiary,,yes
+1150,657,658,25.86,2,primary,,yes
+1151,657,659,88.25,6,primary,Kyhaban-e-Nazar-e-Pakistan,yes
+1152,658,641,66.06,5,primary,Nazaria-e-Pakistan Avenue,yes
+1153,658,654,12.12,1,primary,,yes
+1154,659,647,112.72,7,trunk,UBD Canal Bank Road;Tokhar - M2 Link,yes
+1155,660,662,194.03,12,trunk,Canal Bank Road,yes
+1156,661,691,282.17,23,secondary,Thokar Niaz Baig,no
+1157,661,692,302.66,22,primary,Multan Road,yes
+1158,662,674,256.70,13,trunk,Canal Bank Road,yes
+1159,663,606,272.50,28,tertiary,Abu Dhar al-Ghifari Road,no
+1160,663,646,341.70,35,tertiary,Ibn-e-Ali Road,no
+1161,663,686,554.67,57,tertiary,Ibn-e-Ali Road,no
+1162,663,700,268.01,28,tertiary,Abu Dhar al-Ghifari Road,no
+1163,665,664,9.76,1,tertiary,,yes
+1164,665,669,11.11,1,secondary,Johar Town Main Boulevard,yes
+1165,666,602,338.93,27,secondary,Johar Town Main Boulevard,yes
+1166,666,665,16.45,2,tertiary,,yes
+1167,667,669,9.75,1,tertiary,,yes
+1168,668,642,143.04,15,tertiary,Fatimiyyah Road,no
+1169,668,680,279.57,29,tertiary,Mayo Street,no
+1170,668,686,145.61,15,tertiary,Fatimiyyah Road,no
+1171,669,670,16.54,2,tertiary,,yes
+1172,669,680,76.42,6,secondary,Johar Town Main Boulevard,yes
+1173,670,666,11.11,1,secondary,Johar Town Main Boulevard,yes
+1174,670,684,474.35,49,tertiary,,yes
+1175,671,659,387.53,20,trunk,East Canal Bank Road,yes
+1176,672,585,439.82,45,tertiary,,yes
+1177,672,673,6.68,1,tertiary,,yes
+1178,673,681,172.66,18,tertiary,,yes
+1179,674,675,34.69,2,trunk,Canal Bank Road,yes
+1180,674,678,41.74,4,tertiary,,yes
+1181,675,687,553.78,28,trunk,Canal Bank Road,yes
+1182,676,630,260.48,21,secondary,Abdul Haq Road,yes
+1183,676,644,579.87,60,tertiary,Shofait to Wafaqi Colony,no
+1184,676,677,18.18,2,tertiary,Shofait to Wafaqi Colony,no
+1185,677,676,18.18,2,tertiary,Shofait to Wafaqi Colony,no
+1186,677,706,203.59,16,secondary,Abdul Haq Road,yes
+1187,678,694,176.51,18,tertiary,,yes
+1188,679,675,60.99,6,tertiary,,yes
+1189,680,668,279.57,29,tertiary,Mayo Street,no
+1190,680,702,167.68,13,secondary,Johar Town Main Boulevard,yes
+1191,681,652,522.13,54,tertiary,,yes
+1192,682,666,474.31,49,tertiary,,yes
+1193,682,684,11.82,1,tertiary,Samsani Road,yes
+1194,683,634,290.60,30,tertiary,Samsani Road,yes
+1195,683,682,13.39,1,tertiary,,yes
+1196,684,685,13.71,1,tertiary,,yes
+1197,684,704,109.75,11,tertiary,Samsani Road,yes
+1198,685,683,10.90,1,tertiary,Samsani Road,yes
+1199,686,663,554.67,57,tertiary,Ibn-e-Ali Road,no
+1200,686,668,145.61,15,tertiary,Fatimiyyah Road,no
+1201,686,701,116.68,12,tertiary,Fatimiyyah Road,no
+1202,687,688,9.59,1,trunk,Canal Bank Road,yes
+1203,687,696,54.73,6,tertiary,Canal View Main Road,yes
+1204,688,698,194.22,10,trunk,Canal Bank Road,yes
+1205,689,671,774.04,40,trunk,East Canal Bank Road,yes
+1206,690,646,342.34,35,tertiary,Expo Centre Road,yes
+1207,690,689,27.10,1,trunk,East Canal Bank Road,yes
+1208,691,661,282.17,23,secondary,Thokar Niaz Baig,no
+1209,693,637,466.85,34,primary,Multan Road,yes
+1210,695,679,173.86,18,tertiary,,yes
+1211,697,688,52.58,5,tertiary,کینیل ویو مین روڈ,yes
+1212,699,690,110.36,6,trunk,East Canal Bank Road,yes
+1213,700,663,268.01,28,tertiary,Abu Dhar al-Ghifari Road,no
+1214,701,686,116.68,12,tertiary,Fatimiyyah Road,no
+1215,703,670,239.80,19,secondary,Johar Town Main Boulevard,yes
+1216,705,685,106.79,11,tertiary,Samsani Road,yes
+1217,707,676,218.60,17,secondary,Abdul Haq Road,yes
+1218,708,620,465.18,48,tertiary,,no
+1219,710,653,337.97,35,tertiary,,yes
+1220,712,310,141.43,34,service,Avenue 1 Khayaban-e-Jinnah (synthetic access link),no

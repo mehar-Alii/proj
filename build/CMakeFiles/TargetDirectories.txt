@@ -1,0 +1,9 @@
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/georoute.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/georoute_server.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/algorithm_tests.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/scenario_tests.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/structure_tests.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/validation_tests.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/test.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/edit_cache.dir
+D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/CMakeFiles/rebuild_cache.dir

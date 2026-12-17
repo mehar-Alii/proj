@@ -1,0 +1,155 @@
+Start testing: Dec 17 23:40 Pakistan Standard Time
+----------------------------------------------------------
+1/4 Testing: algorithm_tests
+1/4 Test: algorithm_tests
+Command: "D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/algorithm_tests.exe"
+Directory: D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj
+"algorithm_tests" start time: Dec 17 23:40 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+===== GeoRoute Algorithm Integration Tests =====
+PASS: Real GeoRoute CSV files load successfully
+PASS: Loaded location count is 712
+PASS: UCP Main Gate location ID is available
+PASS: Location hash table resolves UCP Main Gate
+PASS: Loaded directed road count is 1220
+PASS: Undirected CSV roads have reverse rows
+PASS: Named destination Bisharat Chowk is available
+PASS: Dijkstra returns a route with correct endpoints
+PASS: A* returns a route with correct endpoints
+PASS: Dijkstra and A* agree on minimum distance cost
+PASS: A* does not expand more vertices on the distance test
+PASS: Dijkstra and A* agree on minimum base-time cost
+PASS: BFS reaches the destination with correct endpoints
+PASS: DFS reaches the destination with correct endpoints
+PASS: BFS reports route distance and time
+PASS: DFS reports route distance and time
+PASS: Baseline route exists before road updates
+PASS: A route edge can be resolved to a road ID
+PASS: A selected road can be blocked
+PASS: Blocked road is not used by a recalculated route
+PASS: Resetting road statuses restores route availability
+PASS: Congested road status supports simulated-time routing
+PASS: Same start and destination returns a zero-cost route
+PASS: Unknown locations are rejected safely
+
+Algorithm integration test summary
+Passed: 24
+Failed: 0
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"algorithm_tests" end time: Dec 17 23:40 Pakistan Standard Time
+"algorithm_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: scenario_tests
+2/4 Test: scenario_tests
+Command: "D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/scenario_tests.exe"
+Directory: D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj
+"scenario_tests" start time: Dec 17 23:40 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+===== GeoRoute Controlled Graph Tests =====
+PASS: Controlled graph contains all test locations
+PASS: Distance routing chooses the shorter route
+PASS: Distance route uses the short slow branch
+PASS: Time routing chooses the faster route
+PASS: Time route uses the long fast branch
+PASS: A one-way road cannot be traversed in reverse
+PASS: The selected road can be marked blocked
+PASS: Blocking the short branch selects an alternate route
+PASS: The blocked road is not used by the alternate route
+PASS: Congestion makes the faster branch preferable
+PASS: Unreachable destination reports no path
+PASS: Same start and destination returns zero cost
+PASS: Dijkstra accepts one of two equal-cost routes
+PASS: A* accepts one of two equal-cost routes
+PASS: Dijkstra and A* agree when routes have equal cost
+PASS: A* and Dijkstra agree on the controlled graph
+PASS: BFS reaches the destination
+PASS: DFS reaches the destination
+
+Controlled graph test summary
+Passed: 18
+Failed: 0
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"scenario_tests" end time: Dec 17 23:40 Pakistan Standard Time
+"scenario_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: structure_tests
+3/4 Test: structure_tests
+Command: "D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/structure_tests.exe"
+Directory: D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj
+"structure_tests" start time: Dec 17 23:40 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+===== GeoRoute Structure Tests =====
+PASS: DynamicArray grows and tracks size
+PASS: DynamicArray stores indexed values
+PASS: DynamicArray removes the last value
+PASS: RoadLinkedList stores adjacency entries
+PASS: RoadLinkedList preserves insertion order
+PASS: RoadLinkedList updates a road status
+PASS: RoadLinkedList stores the updated status
+PASS: MinHeap updates and extracts the minimum
+PASS: MinHeap maintains heap order after extraction
+PASS: MinHeap tracks remaining items
+PASS: IntHashTable finds an inserted key
+PASS: IntHashTable updates an existing key
+PASS: IntHashTable rejects a missing key
+PASS: StringHashTable finds a location name
+PASS: RouteStack follows LIFO order
+PASS: TraversalQueue follows FIFO and circular behavior
+PASS: Graph accepts a valid road
+PASS: Graph rejects duplicate road IDs
+Missing reverse road for road ID 10 (1 -> 2)
+PASS: Graph detects a missing reverse road
+PASS: Graph accepts the reverse road
+PASS: Graph validates an undirected road pair
+
+Structure test summary
+Passed: 21
+Failed: 0
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"structure_tests" end time: Dec 17 23:40 Pakistan Standard Time
+"structure_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: validation_tests
+4/4 Test: validation_tests
+Command: "D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj/build/validation_tests.exe"
+Directory: D:/EDU/ucp slides/4th Semester/1. DS/DS_LAB/DSA Project/proj
+"validation_tests" start time: Dec 17 23:40 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+===== GeoRoute Validation Tests =====
+Invalid locations values at line 2
+PASS: CSV loader rejects malformed location numbers
+Invalid roads values at line 2
+PASS: CSV loader rejects invalid one-way values
+Could not add road at line 3: invalid values or unknown endpoint
+PASS: CSV loader rejects duplicate road IDs
+Missing reverse road for road ID 1 (1 -> 2)
+PASS: CSV loader rejects an undirected road without a reverse row
+
+Validation test summary
+Passed: 4
+Failed: 0
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"validation_tests" end time: Dec 17 23:40 Pakistan Standard Time
+"validation_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 23:40 Pakistan Standard Time

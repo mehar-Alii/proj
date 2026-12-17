@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GeoRoute</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIINfQ3tq4V8k2u5nTQZfJQxM2cJ7Q2YcQ0="
+        crossorigin="" />
+  <link rel="stylesheet" href="/styles.css?v=local-graph-v3" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>GeoRoute</h1>
+      <p>UCP–Johar Town DSA route engine</p>
+    </div>
+    <span id="server-status" class="status-pill">Checking engine…</span>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <section class="card">
+        <h2>Find a route</h2>
+        <label for="start-input">Start location</label>
+        <input id="start-input" list="location-suggestions"
+               value="UCP Main Gate" placeholder="Name or location ID" />
+        <label for="destination-input">Destination</label>
+        <input id="destination-input" list="location-suggestions"
+               placeholder="Name or location ID" />
+        <datalist id="location-suggestions"></datalist>
+
+        <label for="algorithm-select">Algorithm</label>
+        <select id="algorithm-select">
+          <option value="dijkstra">Dijkstra</option>
+          <option value="astar">A*</option>
+        </select>
+        <label for="cost-select">Cost objective</label>
+        <select id="cost-select">
+          <option value="distance">Minimum distance</option>
+          <option value="base_time">Minimum base time</option>
+          <option value="simulated_time">Minimum simulated time</option>
+        </select>
+        <div class="button-row">
+          <button id="route-button" class="primary">Find route</button>
+          <button id="compare-button">Compare</button>
+        </div>
+        <div class="button-row">
+          <button id="bfs-button">BFS</button>
+          <button id="dfs-button">DFS</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Road condition</h2>
+        <label for="road-id-input">Road ID</label>
+        <input id="road-id-input" type="number" placeholder="For example 549" />
+        <label for="road-status-select">Status</label>
+        <select id="road-status-select">
+          <option value="open">Open</option>
+          <option value="congested">Congested</option>
+          <option value="blocked">Blocked</option>
+        </select>
+        <label for="multiplier-input">Congestion multiplier</label>
+        <input id="multiplier-input" type="number" min="1" step="0.1" value="1.5" />
+        <div class="button-row">
+          <button id="status-button">Update road</button>
+          <button id="reset-button">Reset all</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Network statistics</h2>
+        <div id="stats" class="stats">Loading…</div>
+      </section>
+
+      <section class="card result-card">
+        <h2>Engine result</h2>
+        <div id="result" class="result">Choose two locations to begin.</div>
+      </section>
+    </aside>
+
+    <section class="map-panel">
+      <div id="map"></div>
+      <div class="map-note">Local graph: 712 intersections · 1,220 directed roads · route stats from C++</div>
+    </section>
+  </main>
+
+  <footer>Bounded GeoRoute graph map · GeoRoute DSA project</footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+          crossorigin=""></script>
+  <script type="module" src="/app.js?v=local-graph-v3"></script>
+</body>
+</html>
